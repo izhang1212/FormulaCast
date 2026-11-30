@@ -26,6 +26,15 @@ export default function AccuracyBoard({ race, limit }) {
         <div className="meta"><h4>{race.name}</h4><div className="loc">{race.loc}</div></div>
         <span className="pill official">Official grid</span>
       </div>
+      <div className="bfoot bstats">
+        <div className="stat"><span className="k">Mean abs error</span><span className="v">{mae.toFixed(2)} <small>pos</small></span></div>
+        <div className="stat"><span className="k">Within 3</span><span className="v">{w3}<small>%</small></span></div>
+        <div className="stat"><span className="k">Podium hit rate</span><span className="v">{podiumHits}<small>/3</small></span></div>
+        <div className="stat"><span className="k">Points match</span><span className="v">{pointsHits}<small>/10</small></span></div>
+        <div className="stat"><span className="k">Top 10 exact</span><span className="v">{exact}<small>%</small></span></div>
+        <div className="stat grid-stat"><span className="k">Grid</span>
+          <span className="v" style={{ color: "#36d399", fontSize: 16, letterSpacing: ".05em" }}>OFFICIAL</span></div>
+      </div>
       <div className="cols acc"><span>#</span><span>Driver</span><span>P Rank</span><span>Pred</span><span>Actual</span><span>Err</span></div>
       {rows.map((d, i) => {
         const dnf = d.actual == null;
@@ -46,15 +55,6 @@ export default function AccuracyBoard({ race, limit }) {
           </div>
         );
       })}
-      <div className="bfoot">
-        <div className="stat"><span className="k">Mean abs error</span><span className="v">{mae.toFixed(2)} <small>pos</small></span></div>
-        <div className="stat"><span className="k">Within 3</span><span className="v">{w3}<small>%</small></span></div>
-        <div className="stat"><span className="k">Podium hit rate</span><span className="v">{podiumHits}<small>/3</small></span></div>
-        <div className="stat"><span className="k">Points match</span><span className="v">{pointsHits}<small>/10</small></span></div>
-        <div className="stat"><span className="k">Top 10 exact</span><span className="v">{exact}<small>%</small></span></div>
-        <div className="stat grid-stat"><span className="k">Grid</span>
-          <span className="v" style={{ color: "#36d399", fontSize: 16, letterSpacing: ".05em" }}>OFFICIAL</span></div>
-      </div>
     </div>
   );
 }

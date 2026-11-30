@@ -648,6 +648,12 @@ nav {
   flex-wrap: wrap;
 }
 
+/* Stats bar placed at the top of a board (under .bhead) instead of the footer */
+.bfoot.bstats {
+  border-top: none;
+  border-bottom: 1px solid var(--line-soft);
+}
+
 .bfoot .stat {
   display: flex;
   flex-direction: column;
