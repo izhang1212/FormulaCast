@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-07T16:52:47.372171+00:00",
+  "generated_at": "2026-11-30T22:25:48.739387+00:00",
   "test_season": "2019-2026",
   "test_seasons": [
     2019,
@@ -34,25 +34,25 @@
       2025,
       2026
     ],
-    "feature_rows": 3746,
+    "feature_rows": 3570,
     "completed_races": 168,
     "historical_driver_predictions": 3363
   },
   "random_forest": {
     "metrics": {
-      "MAE": 3.26,
+      "MAE": 3.27,
       "Top_10_MAE": 2.0,
       "RMSE": 4.71,
-      "Within_3_Positions": 62.4,
-      "Podium_Accuracy": 66.3,
-      "Baseline_MAE (Grid Order)": 3.59,
+      "Within_3_Positions": 62.3,
+      "Podium_Accuracy": 66.2,
+      "Baseline_MAE (Grid Order)": 3.6,
       "Improvement_Over_Baseline": 0.33
     },
     "cards": [
       {
         "key": "MAE",
         "label": "Mean Abs Error",
-        "value": 3.26,
+        "value": 3.27,
         "unit": "pos",
         "detail": "Average finishing-position miss across all walk-forward holdout seasons."
       },
@@ -73,21 +73,21 @@
       {
         "key": "Within_3_Positions",
         "label": "Within 3",
-        "value": 62.4,
+        "value": 62.3,
         "unit": "%",
         "detail": "Share of all holdout predictions within three finishing positions."
       },
       {
         "key": "Podium_Accuracy",
         "label": "Podium Hit Rate",
-        "value": 66.3,
+        "value": 66.2,
         "unit": "%",
         "detail": "Average overlap between predicted and real podium drivers."
       },
       {
         "key": "Baseline_MAE (Grid Order)",
         "label": "Grid Baseline",
-        "value": 3.59,
+        "value": 3.6,
         "unit": "pos",
         "detail": "Error if each race simply followed qualifying order."
       },
@@ -104,105 +104,105 @@
         "feature": "GridPosition",
         "label": "Grid Position",
         "group": "Qualifying",
-        "importance": 0.5981320282726452,
-        "percent": 59.81
+        "importance": 0.598158916459424,
+        "percent": 59.82
       },
       {
         "feature": "QualiGapPct",
         "label": "Quali Gap PCT",
         "group": "Qualifying",
-        "importance": 0.06747235988710075,
+        "importance": 0.06746060131496226,
         "percent": 6.75
       },
       {
         "feature": "Team_EWM_Finish",
         "label": "Team EWM Finish",
         "group": "Team form",
-        "importance": 0.054471813838286635,
-        "percent": 5.45
+        "importance": 0.05443027896808203,
+        "percent": 5.44
       },
       {
         "feature": "EWM_Points",
         "label": "EWM Points",
         "group": "Recent form",
-        "importance": 0.04748601022357491,
+        "importance": 0.04748759438546319,
         "percent": 4.75
       },
       {
         "feature": "QualiGapToPole",
         "label": "Quali Gap To Pole",
         "group": "Qualifying",
-        "importance": 0.04475125342223573,
-        "percent": 4.48
+        "importance": 0.044722209833942296,
+        "percent": 4.47
       },
       {
         "feature": "EWM_Finish",
         "label": "EWM Finish",
         "group": "Recent form",
-        "importance": 0.03632728479449611,
-        "percent": 3.63
+        "importance": 0.03639155284875242,
+        "percent": 3.64
       },
       {
         "feature": "QualiGapToTeammate",
         "label": "Quali Gap To Teammate",
         "group": "Qualifying",
-        "importance": 0.03473255523821957,
+        "importance": 0.034710457982658614,
         "percent": 3.47
       },
       {
         "feature": "TeamAvgFinish_Last5",
         "label": "Team Average Finish Last5",
         "group": "Team form",
-        "importance": 0.02789032041319095,
+        "importance": 0.027872849180883227,
         "percent": 2.79
       },
       {
         "feature": "PointsMomentum_Last3",
         "label": "Points Momentum Last3",
         "group": "Model signal",
-        "importance": 0.02736815942538196,
+        "importance": 0.02737776082927771,
         "percent": 2.74
       },
       {
         "feature": "FinishStd_Last5",
         "label": "Finish Std Last5",
         "group": "Model signal",
-        "importance": 0.01357337714828437,
+        "importance": 0.013563365910488335,
         "percent": 1.36
       },
       {
         "feature": "EWM_PositionChange",
         "label": "EWM Position Change",
         "group": "Recent form",
-        "importance": 0.009426128865550986,
+        "importance": 0.009441096382835187,
         "percent": 0.94
       },
       {
         "feature": "BestFinish_Last5",
         "label": "Best Finish Last5",
         "group": "Model signal",
-        "importance": 0.007473953049477135,
+        "importance": 0.007460430602389639,
         "percent": 0.75
       },
       {
         "feature": "CareerRaces",
         "label": "Career Races",
         "group": "Model signal",
-        "importance": 0.006269825183577058,
+        "importance": 0.006277223394959246,
         "percent": 0.63
       },
       {
         "feature": "AvgGridDelta_Last5",
         "label": "Average Grid Delta Last5",
         "group": "Qualifying",
-        "importance": 0.006250772496627737,
+        "importance": 0.006264822409852189,
         "percent": 0.63
       },
       {
         "feature": "AvgVsTeammate_Last5",
         "label": "Average Vs Teammate Last5",
         "group": "Team form",
-        "importance": 0.006030813125481281,
+        "importance": 0.006028874794065415,
         "percent": 0.6
       }
     ]

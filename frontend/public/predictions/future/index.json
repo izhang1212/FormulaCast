@@ -1,18 +1,10 @@
 [
   {
     "year": 2026,
-    "round": 17,
-    "name": "Singapore Grand Prix",
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix",
     "mode": "sampled",
-    "race_date": "2026-10-11 12:00:00",
-    "qualifying_date": "2026-10-10 13:00:00"
-  },
-  {
-    "year": 2026,
-    "round": 18,
-    "name": "United States Grand Prix",
-    "mode": "sampled",
-    "race_date": "2026-10-25 20:00:00",
-    "qualifying_date": "2026-10-24 21:00:00"
+    "race_date": "2026-12-06 13:00:00",
+    "qualifying_date": "2026-12-05 14:00:00"
   }
 ]
